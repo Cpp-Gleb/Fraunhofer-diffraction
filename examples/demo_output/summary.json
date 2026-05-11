@@ -1,0 +1,14 @@
+{
+  "wavelength_m": 6.33e-07,
+  "distance_m": 1.0,
+  "pixel_size_m": 9.999999999999999e-06,
+  "aperture_shape": [
+    512,
+    512
+  ],
+  "intensity_max": 1.0,
+  "intensity_min": 3.881930070022364e-13,
+  "center_intensity": 1.0,
+  "x_extent_mm": 63.17636718750001,
+  "y_extent_mm": 63.17636718750001
+}
